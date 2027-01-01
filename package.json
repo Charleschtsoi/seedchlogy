@@ -15,14 +15,21 @@
   },
   "dependencies": {
     "@seedchlogy/shared": "file:./packages/shared",
-    "next": "16.4.5",
+    "next": "16.5.2",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
   "overrides": {
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "sharp": ">=0.35.5"
+    "sharp": ">=0.35.5",
+    "ws@>=6 <7": "6.2.9",
+    "ws@>=7 <8": "7.5.16",
+    "ws@>=8 <9": "8.23.4",
+    "node-forge": "1.5.0",
+    "js-yaml@>=3 <4": "3.15.3",
+    "js-yaml@>=4 <5": "4.3.3",
+    "tar": "8.0.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -30,7 +37,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.5",
+    "eslint-config-next": "16.5.2",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
